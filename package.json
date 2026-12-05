@@ -1,0 +1,7 @@
+{
+  "name": "exam-diagram-renderer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local SVG to PNG dependency for the bundled exam diagram skill",
+  "dependencies": { "sharp": "0.35.4" }
+}

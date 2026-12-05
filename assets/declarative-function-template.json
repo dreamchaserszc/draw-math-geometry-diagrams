@@ -1,0 +1,38 @@
+{
+  "title": "二次函数综合题模板（点线同源焊死 + 垂足 + 翻折）",
+  "paper_width_cm": 6.2,
+  "font_pt": 11.5,
+  "equal_scale": true,
+  "axes": {
+    "x": [-2.4, 4.8],
+    "y": [-1.0, 5.9]
+  },
+  "curves": [
+    {
+      "id": "f",
+      "expr": "-0.5*x**2 + x + 4",
+      "domain": [-2.16, 4.16]
+    }
+  ],
+  "named_points": [
+    { "id": "A", "from_curve_x_intercept": { "curve": "f", "branch": "left" }, "show_marker": true },
+    { "id": "B", "from_curve_x_intercept": { "curve": "f", "branch": "right" }, "show_marker": true },
+    { "id": "C", "from_curve_y_intercept": "f", "show_marker": true },
+    { "id": "P", "on_curve": { "curve": "f", "x": 2.4 }, "show_marker": true },
+    { "id": "Q", "from_foot": { "point": "P", "line": ["B", "C"] }, "show_marker": true },
+    { "id": "B'", "from_reflect": { "point": "B", "line": ["P", "Q"] }, "show_marker": true }
+  ],
+  "polygons": [
+    { "points": ["P", "B'", "Q"], "fill": "#f3f4f6" }
+  ],
+  "lines": [
+    { "from": "B", "to": "C" },
+    { "from": "P", "to": "Q" },
+    { "from": "P", "to": "B", "dashed": true, "role": "original" },
+    { "from": "P", "to": "B'" },
+    { "from": "Q", "to": "B'" }
+  ],
+  "right_angles": [
+    { "vertex": "Q", "ray1": "P", "ray2": "B", "size_scale": 0.85 }
+  ]
+}

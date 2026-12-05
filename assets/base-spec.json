@@ -1,0 +1,60 @@
+{
+  "title": "极简几何示意图基础模板",
+  "canvas": {
+    "width": 920,
+    "height": 540
+  },
+  "style": {
+    "stroke_width": 5.0,
+    "font_size": 62.0,
+    "right_angle_size": 26.0
+  },
+  "lines": [
+    {
+      "id": "AB",
+      "from": [100, 330],
+      "to": [820, 330]
+    },
+    {
+      "id": "OC",
+      "from": [460, 330],
+      "to": [300, 170]
+    },
+    {
+      "id": "OE",
+      "from": [460, 330],
+      "to": [620, 170]
+    }
+  ],
+  "named_points": [
+    {"id": "A", "at": [100, 330], "label_at": [46, 350], "role": "endpoint"},
+    {"id": "B", "at": [820, 330], "label_at": [842, 350], "role": "endpoint"},
+    {"id": "C", "at": [300, 170], "label_at": [254, 148], "role": "endpoint"},
+    {"id": "E", "at": [620, 170], "label_at": [632, 148], "role": "endpoint"},
+    {"id": "O", "at": [460, 330], "label_at": [438, 398], "role": "intersection"}
+  ],
+  "require_full_angle_naming": true,
+  "angle_vertices": [
+    {"vertex_id": "O", "ray_point_ids": ["A", "C", "B", "E"]}
+  ],
+  "right_angles": [
+    {
+      "vertex_id": "O",
+      "ray1_point_id": "C",
+      "ray2_point_id": "E",
+      "size": 26
+    }
+  ],
+  "checks": [
+    {
+      "type": "perpendicular",
+      "vertex": [460, 330],
+      "toward1": [300, 170],
+      "toward2": [620, 170]
+    },
+    {
+      "type": "collinear",
+      "points": [[100, 330], [460, 330], [820, 330]]
+    }
+  ]
+}

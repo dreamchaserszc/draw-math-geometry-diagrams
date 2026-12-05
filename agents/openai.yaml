@@ -1,0 +1,4 @@
+interface:
+  display_name: "极简数学题图"
+  short_description: "绘制中学平面几何及简单函数坐标图，控制信息并完成视觉验收"
+  default_prompt: "使用 $draw-math-geometry-diagrams 判断这道题是否需要配图，并绘制信息克制、不泄露答案的平面几何图或函数坐标图。"

@@ -1,0 +1,36 @@
+{
+  "title": "平面几何折叠题模板（向量反射刚体全等）",
+  "paper_width_cm": 6.0,
+  "font_pt": 11.5,
+  "equal_scale": true,
+  "named_points": [
+    { "id": "A", "xy": [0, 3], "show_marker": false },
+    { "id": "B", "xy": [0, 0], "show_marker": false },
+    { "id": "C", "xy": [8.2, 0], "ghost": true, "show_marker": false },
+    { "id": "D", "xy": [8.2, 3], "ghost": true, "show_marker": false },
+    { "id": "F", "xy": [3.8, 0], "show_marker": false },
+    { "id": "F_dir", "from_polar": { "origin": "F", "r": 4.0, "deg": 65 }, "hidden": true },
+    { "id": "E", "from_intersect": { "line1": ["F", "F_dir"], "line2": ["A", "D"] }, "show_marker": false },
+    { "id": "C'", "from_reflect": { "point": "C", "line": ["E", "F"] }, "show_marker": false },
+    { "id": "D'", "from_reflect": { "point": "D", "line": ["E", "F"] }, "show_marker": false }
+  ],
+  "polygons": [
+    { "points": ["E", "F", "C'", "D'"], "fill": "#f3f4f6" }
+  ],
+  "lines": [
+    { "from": "E", "to": "D", "dashed": true, "role": "original" },
+    { "from": "D", "to": "C", "dashed": true, "role": "original" },
+    { "from": "F", "to": "C", "dashed": true, "role": "original" },
+    { "from": "A", "to": "B" },
+    { "from": "B", "to": "F" },
+    { "from": "A", "to": "E" },
+    { "from": "E", "to": "F", "dashed": true, "role": "crease" },
+    { "from": "F", "to": "C'" },
+    { "from": "C'", "to": "D'" },
+    { "from": "D'", "to": "E" }
+  ],
+  "given_angles": [
+    { "vertex": "F", "ray1": "B", "ray2": "C'", "text": "1", "expect_deg": 50.0, "show_arc": true, "arc_scale": 1.45, "label_offset_factor": 0.72 },
+    { "vertex": "F", "ray1": "C'", "ray2": "E", "text": "2", "expect_deg": 65.0, "show_arc": true, "arc_scale": 1.85, "label_offset_factor": 0.72 }
+  ]
+}
